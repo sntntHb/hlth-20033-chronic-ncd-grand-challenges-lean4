@@ -1,0 +1,18 @@
+{
+  "title": "Pure Lean 4 Formal Resolution of HLTH-20033: Grand Challenges in Chronic Non-Communicable Diseases",
+  "description": "Standalone zero-import Lean 4.36.0 formalization of HLTH-20033 (Daar et al., Nature 2007, doi:10.1038/450494a): PAF exposure reduction, Geoffrey Rose prevention paradox, joint risk-factor synergy, fiscal OOP protection, and global NCD burden reduction.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "chronic NCD",
+    "public health",
+    "HLTH-20033"
+  ]
+}
