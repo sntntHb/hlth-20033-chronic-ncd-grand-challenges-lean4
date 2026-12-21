@@ -8,6 +8,7 @@ authors:
 repository-code: "https://github.com/sntntHb/hlth-20033-chronic-ncd-grand-challenges-lean4"
 license: MIT
 version: "1.0.0"
+doi: "10.5281/zenodo.25475924"
 date-released: "2026-12-21"
 keywords:
   - lean4

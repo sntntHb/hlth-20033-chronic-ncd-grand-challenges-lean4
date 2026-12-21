@@ -1,6 +1,6 @@
 # HLTH-20033: Formal Prevention & Fiscal Theory for Chronic Non-Communicable Diseases (Lean 4)
 
-[![Verify Lean 4](https://github.com/sntntHb/hlth-20033-chronic-ncd-grand-challenges-lean4/actions/workflows/verify-lean4.yml/badge.svg)](https://github.com/sntntHb/hlth-20033-chronic-ncd-grand-challenges-lean4/actions/workflows/verify-lean4.yml)
+[![Verify Lean 4](https://github.com/sntntHb/hlth-20033-chronic-ncd-grand-challenges-lean4/actions/workflows/verify-lean4.yml/badge.svg)](https://github.com/sntntHb/hlth-20033-chronic-ncd-grand-challenges-lean4/actions/workflows/verify-lean4.yml) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25475924.svg)](https://doi.org/10.5281/zenodo.25475924)
 
 Machine-checked, standalone **Lean 4** (`leanprover/lean4:v4.36.0`, zero external dependencies, `Init`-only) formalization addressing **HLTH-20033** (Abdallah S. Daar, Peter A. Singer, Deepa Leah Persad, et al., *"Grand challenges in chronic non-communicable diseases"*, *Nature*, Vol. 450, pp. 494–496, 2007, `doi:10.1038/450494a`).
 
@@ -16,3 +16,7 @@ Machine-checked, standalone **Lean 4** (`leanprover/lean4:v4.36.0`, zero externa
 lean -o ChronicNCDGrandChallengesResolution.olean ChronicNCDGrandChallengesResolution.lean
 python3 verify_all.py
 ```
+
+## Citation & Permanent Archive
+- **Zenodo Version DOI (`v1.0.0`):** [`10.5281/zenodo.25475924`](https://doi.org/10.5281/zenodo.25475924)
+- **Zenodo Concept DOI (all versions):** [`10.5281/zenodo.25475923`](https://doi.org/10.5281/zenodo.25475923)
