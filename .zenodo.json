@@ -1,11 +1,11 @@
 {
-  "title": "Pure Lean 4 Formal Resolution of HLTH-20033: Grand Challenges in Chronic Non-Communicable Diseases",
-  "description": "Standalone zero-import Lean 4.36.0 formalization of HLTH-20033 (Daar et al., Nature 2007, doi:10.1038/450494a): PAF exposure reduction, Geoffrey Rose prevention paradox, joint risk-factor synergy, fiscal OOP protection, and global NCD burden reduction.",
+  "title": "Lean 4 Mathematical Model Formalization for HLTH-20033: Grand Challenges in Chronic Non-Communicable Diseases",
+  "description": "<p>This repository provides a machine-checked Lean 4 mathematical model formalization motivated by <strong>HLTH-20033</strong> (Abdallah S. Daar, Peter A. Singer, Deepa Leah Persad, et al., <em>Grand challenges in chronic non-communicable diseases</em>, <em>Nature</em>, Vol. 450, pp. 494–496, 2007, DOI: 10.1038/450494a). It formalizes idealized mathematical structures related to <strong>Grand Challenges in Chronic Non-Communicable Diseases</strong>; it is a theoretical formalization and does not claim to resolve empirical, clinical, or policy open questions of the source literature.</p><p>Over an arbitrary ordered field <code>K</code>, 5 main theorems are proved: (1) <code>paf_exposure_reduction_theorem</code> (paf exposure reduction theorem) establishes <code>paf p1 RR − paf p2 RR = ((p1 − p2) · (RR − 1)) / ((1 + p1 · (RR − 1)) · (1 + p2 · (RR − 1))) ∧ paf p2 RR &lt; paf p1 RR</code>; (2) <code>rose_population_vs_high_risk_paradox</code> (rose population vs high risk paradox) establishes <code>NH · dH &lt; (NH + NM) · dP ↔ NH · (dH − dP) &lt; NM · dP</code>; (3) <code>joint_ncd_risk_superadditivity</code> (joint NCD risk superadditivity) establishes <code>((1 + e1) · (1 + e2) − 1) − (e1 + e2) = e1 · e2 ∧ e1 + e2 &lt; (1 + e1) · (1 + e2) − 1</code>; (4) <code>fiscal_tax_and_oop_protection</code> (fiscal tax and oop protection) establishes <code>Q0 − (Q0 − eta · dP) = eta · dP ∧ Q0 − eta · dP &lt; Q0 ∧ C / Y − (C − s) / Y = s / Y ∧ (C − s) / Y &lt; C / Y</code>; (5) <code>global_ncd_burden_reduction</code> proves that across <code>n</code> weighted strata (<code>N(i) ≥ 0</code>, <code>∑ N(i) &gt; 0</code>), uniform per-stratum gains strictly raise the weighted aggregate (<code>finSum (fun i =&gt; Pop i · m1 i) &lt; finSum (fun i =&gt; Pop i · m0 i)</code>). A concrete exact-rational witness <code>ncd_rose_paradox_and_synergy_witness</code> over <code>RatQ</code> verifies <code>NH = 100, NM = 900, dH = 1/10, dP = 1/50, e1 = 1/2, e2 = 3/5</code> satisfying <code>NH·dH &lt; (NH + NM)·dP ∧ ((1 + e1)·(1 + e2) − 1) − (e1 + e2) = 3/10 ∧ paf (1/5) (3) &lt; paf (2/5) (3)</code>.</p><p>All proofs are machine-checked in <code>ChronicNCDGrandChallengesResolution.lean</code> (1,214 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20033-chronic-ncd-grand-challenges-lean4.</p>",
   "upload_type": "software",
   "license": "MIT",
   "creators": [
     {
-      "name": "sntntHb"
+      "name": "Takeyama, Keito"
     }
   ],
   "keywords": [
@@ -14,5 +14,12 @@
     "chronic NCD",
     "public health",
     "HLTH-20033"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1038/450494a",
+      "relation": "references",
+      "scheme": "doi"
+    }
   ]
 }
